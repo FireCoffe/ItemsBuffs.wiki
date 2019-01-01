@@ -17,21 +17,20 @@ Aqua Scepter, Bananarang, Blizzard Staff, Blue Moon, Bone, Book of Skulls
 
 ![](https://forums.terraria.org/index.php?attachments/capture-2018-12-30-15_31_32-png.214886/)
 
-1.book of nerfs - show all nerfs that mod removed 
+**1.book of nerfs** - show all nerfs that mod removed 
 MELEE : SHOW ONLY MELEE NERFS ,
 MAGIC : SHOW ONLY MAGIC NERFS , 
 THROWN : SHOW ONLY THROW WEAPONS NERFS , 
 RANGED: SHOW ONLY RANGE WEAPONS NERFS , 
 SUMMON : SHOW ONLY SUMMOM NERFS
 
-2.Rod of Discord - work same as rod of discord but on use doesnt give debuff
+**2.Rod of Discord** - work same as rod of discord but on use doesnt give debuff
 
-3.Potions
+**3.Democrimtane bar** - collect 15 to craft bloody spine or worm food , drop from orb/crimson heart
+when is OrbHeartBossSpawn = true in mod config 
+
+**4.Potions**
 1.parallel dimensions Potion - make u immune to chaos state , 8 minute duration
 2.Sickness immunity Potion - make u immune to mana sickness , 8 minute duration
 
-
-Gameplay changes: Removed nerfs, **every crimson heart/orb will drop democrimtane bar that can be used to craft bloody spine and worm food if OrbHeartBossSpawn is set to true in mod config**
-this was added for this reason (1.3.6 changelog) ![](https://forums.terraria.org/index.php?attachments/49204778_1250415685114077_7697745742886076416_n-png.214887/)
-
-
+[TCF Version](https://forums.terraria.org/index.php?threads/removed-nerfs-of-items.71134/)
