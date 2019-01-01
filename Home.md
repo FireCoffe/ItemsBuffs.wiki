@@ -18,13 +18,13 @@ Aqua Scepter, Bananarang, Blizzard Staff, Blue Moon, Bone, Book of Skulls
 ![](https://forums.terraria.org/index.php?attachments/capture-2018-12-30-15_31_32-png.214886/)
 
 **1.book of nerfs** - show all nerfs that mod removed
->  
-**book of nerfs Melee** - show only melee type weapons nerfs
-**book of nerfs magic** - show only magic type weapons nerfs
-**book of nerfs thrown** - show only thrown type weapons nerfs
-**book of nerfs ranged** - show only range type weapons nerfs
-**book of nerfs Melee** - show only summon type weapons nerfs
-> 
+ 
+> **book of nerfs Melee** - show only melee type weapons nerfs
+> **book of nerfs magic** - show only magic type weapons nerfs
+> **book of nerfs thrown** - show only thrown type weapons nerfs
+> **book of nerfs ranged** - show only range type weapons nerfs
+> **book of nerfs Melee** - show only summon type weapons nerfs
+ 
 **2.Rod of Discord** - work same as rod of discord but on use doesnt give debuff
 
 **3.Democrimtane bar** - collect 15 to craft bloody spine or worm food , drop from orb/crimson heart
