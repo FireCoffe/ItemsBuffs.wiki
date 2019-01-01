@@ -2,7 +2,7 @@
 Welcome to the Removed nerfs of items wiki!
 
 **what the mod is about ?**
-the was create for purpuse to remove all nerfs in terraria
+the mod was create for purpuse to remove all nerfs in terraria
 
 **Removed Nerfs:**
 Aqua Scepter, Bananarang, Blizzard Staff, Blue Moon, Bone, Book of Skulls
