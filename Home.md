@@ -32,6 +32,6 @@ SUMMON : SHOW ONLY SUMMOM NERFS
 
 
 Gameplay changes: Removed nerfs, **every crimson heart/orb will drop democrimtane bar that can be used to craft bloody spine and worm food if OrbHeartBossSpawn is set to true in mod config**
-this was added for this reason ![](https://forums.terraria.org/index.php?attachments/49204778_1250415685114077_7697745742886076416_n-png.214887/)
+this was added for this reason (1.3.6 changelog) ![](https://forums.terraria.org/index.php?attachments/49204778_1250415685114077_7697745742886076416_n-png.214887/)
 
 
