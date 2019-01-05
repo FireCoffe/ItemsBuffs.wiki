@@ -28,4 +28,6 @@ when is OrbHeartBossSpawn = true in mod config
 1.parallel dimensions Potion - make u immune to chaos state , 8 minute duration
 2.Sickness immunity Potion - make u immune to mana sickness , 8 minute duration
 
+THIS PAGE IS IN W.I.P
+
 [TCF Version](https://forums.terraria.org/index.php?threads/removed-nerfs-of-items.71134/)
