@@ -1,7 +1,7 @@
 Welcome to the Removed nerfs of items wiki!
+***
 
-**what the mod is about ?**
-the mod was create for purpuse to remove all nerfs in terraria
+
 
 **Removed Nerfs:**
 Aqua Scepter, Bananarang, Blizzard Staff, Blue Moon, Bone, Book of Skulls
@@ -14,19 +14,6 @@ Aqua Scepter, Bananarang, Blizzard Staff, Blue Moon, Bone, Book of Skulls
   Shadowbeam Staff, Slime Staff, Spectre Hood, Staff of Regrowth, Star Cannon, Stardust Dragon staff, Sunfury
   StarFury, Unholy Trident, Valkyrie Yoyo, Vampire Knifes, Vilethorn, Vortex Beater
 
-![](https://forums.terraria.org/index.php?attachments/capture-2018-12-30-15_31_32-png.214886/)
-
-**1.book of nerfs** - show all nerfs that mod removed
- includes all volumes/category of nerfs like summon,ranged
- 
-**2.Rod of Discord** - work same as rod of discord but on use doesnt give debuff
-
-**3.Democrimtane bar** - collect 15 to craft bloody spine or worm food , drop from orb/crimson heart
-when is OrbHeartBossSpawn = true in mod config 
-
-**4.Potions**
-1.parallel dimensions Potion - make u immune to chaos state , 8 minute duration
-2.Sickness immunity Potion - make u immune to mana sickness , 8 minute duration
 
 THIS PAGE IS IN W.I.P
 
