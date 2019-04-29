@@ -1,1 +1,1 @@
-![https://forums.terraria.org/index.php?threads/removed-nerfs-of-items.71134/](https://forums.terraria.org/index.php?attachments/icon-png.214884/)
+![https://forums.terraria.org/index.php?attachments/icon-png.216150//)
