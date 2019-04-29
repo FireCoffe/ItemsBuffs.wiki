@@ -14,7 +14,4 @@ Aqua Scepter, Bananarang, Blizzard Staff, Blue Moon, Bone, Book of Skulls
   Shadowbeam Staff, Slime Staff, Spectre Hood, Staff of Regrowth, Star Cannon, Stardust Dragon staff, Sunfury
   StarFury, Unholy Trident, Valkyrie Yoyo, Vampire Knifes, Vilethorn, Vortex Beater
 
-
-THIS PAGE IS IN W.I.P
-
-[TCF Version](https://forums.terraria.org/index.php?threads/removed-nerfs-of-items.71134/)
+[mod forum page](https://forums.terraria.org/index.php?threads/removed-nerfs-of-items.71134/)
