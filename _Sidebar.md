@@ -1,1 +1,1 @@
-![https://forums.terraria.org/index.php?attachments/icon-png.216150//)
+![](https://forums.terraria.org/index.php?attachments/icon-png.216150/)
