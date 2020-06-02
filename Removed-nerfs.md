@@ -1,8 +1,3 @@
-Welcome to the Removed nerfs of items wiki!
-***
-
-
-
 **Removed Nerfs:**
 Aqua Scepter, Bananarang, Blizzard Staff, Blue Moon, Bone, Book of Skulls
   Copper Shortsword, Crystal Storm, Cuttlass, Demon Scythe, Diamond Staff, Flamarang, Flamelash, Flower of Fire, Frost Staff
